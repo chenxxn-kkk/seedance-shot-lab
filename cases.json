@@ -1,0 +1,456 @@
+{
+  "schema_version": 1,
+  "verified_on": "2026-11-29",
+  "pricing": {
+    "credits_per_output_second": 12,
+    "reference_usd_per_credit": "0.01",
+    "max_l_monthly_credits": 18000,
+    "max_l_prices_usd": {
+      "monthly": "149.00",
+      "quarterly": "379.95",
+      "yearly": "1430.40"
+    },
+    "rates_source": "https://callirra.com/advantages/seedance",
+    "plans_source": "https://callirra.com/advantages",
+    "credit_rules": "https://callirra.com/pricing"
+  },
+  "source_manifest_at_verification": "https://callirra.com/_next/static/chunks/app/(site)/seedance2.5/page-955f5e54a37b2c8b.js",
+  "cards": [
+    {
+      "id": "prism-turntable",
+      "title": {
+        "en": "Does a cap notch stay in place during a camera orbit?",
+        "zh": "环绕镜头中，瓶盖的刻痕会移位吗？"
+      },
+      "brief": {
+        "en": "A product insert for a glassmaker’s catalogue. The two camera directions test whether the cap mark and its reflection can be tracked independently.",
+        "zh": "为玻璃工坊拍一段产品特写。两组只改变相机运动方向，观察瓶盖刻痕和镜中倒影能否各自连续。"
+      },
+      "source": {
+        "title": "Fragrance orbit",
+        "description": {
+          "en": "The source pairs a camera orbit with a glass perfume bottle and moving light.",
+          "zh": "原片以环绕镜头拍摄玻璃香水瓶，光线随时间变化。"
+        },
+        "page": "https://callirra.com/seedance2.5#seedance-first-party",
+        "mp4": "https://callirra.com/videos/fresh-media/seedance-2.5/seedance25-fragrance-orbit-showcase.mp4",
+        "asset_id": "seedance25-fragrance-orbit"
+      },
+      "settings": {
+        "model": "seedance-2.5",
+        "mode": "text-to-video",
+        "resolution": "720p",
+        "duration": 5,
+        "aspect_ratio": "16:9"
+      },
+      "control": {
+        "en": "Direction of a 45° camera arc; the subject, mark, lighting and lens stay fixed.",
+        "zh": "仅改变相机绕行 45° 的方向；主体、刻痕、光源和镜头规格固定。"
+      },
+      "prompt": {
+        "en": "One unbroken 5-second tabletop insert, horizontal 16:9. A sealed triangular olive-oil vial stands on a grey tile marked with a white cross. Its opaque lime cap has one vertical black notch facing the viewer. A single rectangular softbox stays camera-left. Eye-level 70 mm framing, steady focus, no lettering. Start on the whole vial. A small mirror behind it shows only its right edge. Finish with a still hold.",
+        "zh": "横向 16:9，5 秒一镜到底。三棱形橄榄油瓶封口，摆在划有白色十字的灰瓷砖上。青柠色不透明瓶盖正对镜头，有一道黑色竖槽。左侧固定一盏矩形柔光灯。平视、70 毫米景别、焦点稳定、没有文字。起始见整瓶，瓶后小镜子只能照到右侧边缘，结尾停稳。"
+      },
+      "variant_clauses": {
+        "A": {
+          "en": "During the middle three seconds, the camera arcs 45 degrees clockwise around the stationary vial.",
+          "zh": "中间三秒，相机围绕静止的瓶子顺时针移动 45 度。"
+        },
+        "B": {
+          "en": "During the middle three seconds, the camera arcs 45 degrees counterclockwise around the stationary vial.",
+          "zh": "中间三秒，相机围绕静止的瓶子逆时针移动 45 度。"
+        }
+      },
+      "timeline": [
+        {
+          "start": 0,
+          "end": 1,
+          "action": {
+            "en": "Read the cap notch against the cross.",
+            "zh": "对照十字确认黑槽位置。"
+          }
+        },
+        {
+          "start": 1,
+          "end": 4,
+          "action": {
+            "en": "Track the notch as the near edge passes the mirror.",
+            "zh": "近侧棱线经过镜面时跟踪黑槽。"
+          }
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "action": {
+            "en": "Check the last frame for an extra notch or a shifted base.",
+            "zh": "检查末帧是否多出刻痕或瓶底移位。"
+          }
+        }
+      ],
+      "rubric": [
+        {
+          "axis": {
+            "en": "Mark identity",
+            "zh": "刻痕"
+          },
+          "target": {
+            "en": "One mark stays attached to the same cap face for the entire orbit.",
+            "zh": "全程只有一条刻痕，固定在同一瓶盖表面。"
+          }
+        },
+        {
+          "axis": {
+            "en": "Camera path",
+            "zh": "运镜"
+          },
+          "target": {
+            "en": "The tile cross stays below the base; the camera moves in the requested direction and stops once.",
+            "zh": "十字保持在瓶底，相机按指定方向移动，只停一次。"
+          }
+        },
+        {
+          "axis": {
+            "en": "Reflection",
+            "zh": "反射"
+          },
+          "target": {
+            "en": "The mirror follows the moving edge without inventing a second vial.",
+            "zh": "镜中边缘连续移动，不凭空多出一只瓶子。"
+          }
+        }
+      ],
+      "veto": {
+        "en": "A cut or a duplicate physical vial during the move.",
+        "zh": "运镜中出现剪切或实体瓶子复制。"
+      },
+      "experiment_status": "unrun"
+    },
+    {
+      "id": "platform-crossing",
+      "title": {
+        "en": "Can two couriers cross without exchanging props?",
+        "zh": "两名信使交错时会不会互换道具？"
+      },
+      "brief": {
+        "en": "A vertical blocking rehearsal. Two fixed coat colours and two different prop shapes make identity swaps easier to spot.",
+        "zh": "竖屏走位练习。用两种固定上衣颜色和两种形状不同的道具，让身份互换更容易被发现。"
+      },
+      "source": {
+        "title": "Rainy underpass choreography",
+        "description": {
+          "en": "The source follows three performers crossing a wet underpass in a vertical frame.",
+          "zh": "原片为竖构图，呈现三人在潮湿地下通道中的交错动作。"
+        },
+        "page": "https://callirra.com/seedance2.5#seedance-first-party",
+        "mp4": "https://callirra.com/videos/fresh-media/seedance-2.5/seedance25-street-choreography-showcase.mp4",
+        "asset_id": "seedance25-street-choreography"
+      },
+      "settings": {
+        "model": "seedance-2.5",
+        "mode": "text-to-video",
+        "resolution": "720p",
+        "duration": 6,
+        "aspect_ratio": "9:16"
+      },
+      "control": {
+        "en": "Depth spacing during the crossing. Camera, paths, speed, wardrobe and props remain fixed.",
+        "zh": "仅改变交错时的前后间距；机位、行进方向、步速、着装和道具固定。"
+      },
+      "prompt": {
+        "en": "Six seconds in vertical 9:16, one stationary full-body shot on a dry station platform. Two adult couriers start at opposite frame edges. A rust-jacket courier carries a yellow tube to the right. A teal-jacket courier carries a white cube to the left. Rust passes in front of teal at the middle floor stripe; each continues to the opposite edge. Level camera, no cuts, both pairs of shoes always in frame, empty background. Hold briefly before and after they cross.",
+        "zh": "竖屏 9:16，6 秒，固定全身机位。干燥的站台上，两名成年信使分别从画面两端起步。铁锈色上衣者拿黄色圆筒向右，蓝绿色上衣者拿白色立方盒向左。在中间地面标线处铁锈色人物从前方穿过，各自走向对侧。相机保持水平，不剪切，鞋子始终入画，背景净空。交错前后都短暂停留。"
+      },
+      "variant_clauses": {
+        "A": {
+          "en": "Their two tracks are separated front to back by one shoe length.",
+          "zh": "两条路线的前后间距为一只鞋的长度。"
+        },
+        "B": {
+          "en": "Their two tracks are separated front to back by one long stride.",
+          "zh": "两条路线的前后间距为一大步。"
+        }
+      },
+      "timeline": [
+        {
+          "start": 0,
+          "end": 2,
+          "action": {
+            "en": "Associate each coat with a prop and direction.",
+            "zh": "记下每种衣色对应的道具和移动方向。"
+          }
+        },
+        {
+          "start": 2,
+          "end": 4,
+          "action": {
+            "en": "At the centre stripe, watch which pair of shoes occludes the other.",
+            "zh": "经过中线时确认鞋子的遮挡顺序。"
+          }
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "action": {
+            "en": "Check each outgoing hand and the final destinations.",
+            "zh": "核对离场时手里的道具和人物去向。"
+          }
+        }
+      ],
+      "rubric": [
+        {
+          "axis": {
+            "en": "Prop identity",
+            "zh": "道具对应"
+          },
+          "target": {
+            "en": "Tube stays with rust and cube with teal before and after crossing.",
+            "zh": "交错前后，圆筒始终跟随铁锈色，方盒始终跟随蓝绿色。"
+          }
+        },
+        {
+          "axis": {
+            "en": "Depth order",
+            "zh": "前后关系"
+          },
+          "target": {
+            "en": "Rust crosses in front once; teal reappears on its original track.",
+            "zh": "铁锈色人物从前方通过一次，蓝绿色人物沿原路线重新出现。"
+          }
+        },
+        {
+          "axis": {
+            "en": "Foot contact",
+            "zh": "脚部接触"
+          },
+          "target": {
+            "en": "Both pairs of feet visibly plant on the floor while the camera remains still.",
+            "zh": "机位固定，两双鞋在迈步时都能看到落地。"
+          }
+        }
+      ],
+      "veto": {
+        "en": "A missing courier after the overlap or either prop changes owners.",
+        "zh": "重叠后有人消失，或两件道具中任一件易手。"
+      },
+      "experiment_status": "unrun"
+    },
+    {
+      "id": "paper-iris",
+      "title": {
+        "en": "Can a folded iris open without gaining a petal?",
+        "zh": "纸鸢尾展开时会不会多一片花瓣？"
+      },
+      "brief": {
+        "en": "A square stop-motion-style material test. Count marked paper parts as the object changes shape.",
+        "zh": "方画幅的纸材变形练习。形变前后清点有标记的纸片。"
+      },
+      "source": {
+        "title": "Clockwork botanical seed",
+        "description": {
+          "en": "The source follows a mechanical seed through a continuous botanical transformation.",
+          "zh": "原片通过一次连续变形，让机械种子转变成植物。"
+        },
+        "page": "https://callirra.com/seedance2.5#seedance-first-party",
+        "mp4": "https://callirra.com/videos/fresh-media/seedance-2.5/seedance25-botanical-clock-showcase.mp4",
+        "asset_id": "seedance25-botanical-clock"
+      },
+      "settings": {
+        "model": "seedance-2.5",
+        "mode": "text-to-video",
+        "resolution": "720p",
+        "duration": 8,
+        "aspect_ratio": "1:1"
+      },
+      "control": {
+        "en": "Order of opening. The folding mechanism, camera, colours, pace and initial state are shared.",
+        "zh": "只改变展开顺序；折叠结构、镜头、颜色、节奏和初始状态一致。"
+      },
+      "prompt": {
+        "en": "Eight seconds, square 1:1. Locked overhead macro shot of a folded paper iris on a blue cutting mat. Exactly three ivory triangular flaps meet at a copper pin. Their visible tips have one, two and three blue dots respectively. Keep the pin, folds and mat fixed. Between seconds two and six the flaps pivot outwards at their creases, revealing a red triangle under each. All three stay attached. The last two seconds hold on the open assembly. Diffuse daylight, no cuts, no hands.",
+        "zh": "8 秒，1:1 方画幅。蓝色切割垫上有一枚折纸鸢尾，固定俯拍微距。三片象牙白三角纸片在铜色铆钉处相接，尖端分别画一个、两个和三个蓝点。铆钉、折线和垫板位置固定。第 2 至 6 秒纸片沿折痕向外转开，每片下方露出一个红三角；三片始终连在一起。最后两秒停在展开状态。漫射日光，不剪切，没有手。"
+      },
+      "variant_clauses": {
+        "A": {
+          "en": "Open all three flaps at the same time.",
+          "zh": "三片纸片同时展开。"
+        },
+        "B": {
+          "en": "Open the flaps one at a time, in the order of their dot counts.",
+          "zh": "按蓝点数量从少到多依次展开。"
+        }
+      },
+      "timeline": [
+        {
+          "start": 0,
+          "end": 2,
+          "action": {
+            "en": "Count three marked tips and locate the copper pin.",
+            "zh": "数出三片带点尖端，定位铜色铆钉。"
+          }
+        },
+        {
+          "start": 2,
+          "end": 6,
+          "action": {
+            "en": "Inspect which flap moves first and whether each hinge persists.",
+            "zh": "观察启动顺序，确认每个铰接点都在。"
+          }
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "action": {
+            "en": "Count three red triangles in the settled open assembly.",
+            "zh": "在静止的展开结构中清点三个红三角。"
+          }
+        }
+      ],
+      "rubric": [
+        {
+          "axis": {
+            "en": "Part count",
+            "zh": "部件数"
+          },
+          "target": {
+            "en": "Exactly three marked flaps remain attached to one stationary pin.",
+            "zh": "三片带点纸片始终连在同一固定铆钉上。"
+          }
+        },
+        {
+          "axis": {
+            "en": "Opening order",
+            "zh": "展开顺序"
+          },
+          "target": {
+            "en": "Visible movement follows the requested simultaneous or sequential order.",
+            "zh": "画面表现出所指定的同步或依次展开。"
+          }
+        },
+        {
+          "axis": {
+            "en": "End state",
+            "zh": "末态"
+          },
+          "target": {
+            "en": "All three red triangles can be distinguished during the final hold.",
+            "zh": "末尾停顿时能分辨出三个红三角。"
+          }
+        }
+      ],
+      "veto": {
+        "en": "A fourth flap appears or the assembly is replaced through a cut.",
+        "zh": "出现第四片纸片，或剪切后结构被替换。"
+      },
+      "experiment_status": "unrun"
+    },
+    {
+      "id": "counter-to-quay",
+      "title": {
+        "en": "Will a foreground action hand attention to a distant boat?",
+        "zh": "前景动作能否把注意力交给远处的小船？"
+      },
+      "brief": {
+        "en": "A depth-of-field test for a ten-second editorial insert, using a cup, a window and one crossing boat.",
+        "zh": "十秒环境插镜的景深实验，画面只用到杯子、窗户和一艘横向移动的小船。"
+      },
+      "source": {
+        "title": "Coastal kitchen at first light",
+        "description": {
+          "en": "The source moves from kitchen work toward a harbour view in one ten-second take.",
+          "zh": "十秒原片从厨房工作转到港口景色，一镜完成。"
+        },
+        "page": "https://callirra.com/seedance2.5#seedance-first-party",
+        "mp4": "https://callirra.com/videos/fresh-media/seedance-2.5/seedance25-coastal-kitchen-showcase.mp4",
+        "asset_id": "seedance25-coastal-kitchen"
+      },
+      "settings": {
+        "model": "seedance-2.5",
+        "mode": "text-to-video",
+        "resolution": "720p",
+        "duration": 10,
+        "aspect_ratio": "16:9"
+      },
+      "control": {
+        "en": "Time at which focus starts to shift. Blocking, framing, the one-second focus transition and boat timing are fixed.",
+        "zh": "只改变开始移焦的时间；走位、构图、一秒移焦时长和船只经过的时机固定。"
+      },
+      "prompt": {
+        "en": "Horizontal 16:9, ten-second single locked shot from a breakfast counter looking through an open window. A red enamel cup is close to the lens on the left. A single white boat is visible in the distant harbour to the right. At second two a hand sets a silver spoon inside the cup and leaves. From seconds five to eight the boat crosses the window left to right. Begin with the cup sharp and the harbour soft. Make one smooth one-second pull to the boat and hold that focus to the end. Keep framing fixed, natural morning light, no captions.",
+        "zh": "横向 16:9，10 秒。固定机位从早餐台望向敞开的窗户，左侧近景是一只红色搪瓷杯，右侧远处港口内有一艘白船。第 2 秒一只手把银勺放进杯中并离开。第 5 至 8 秒船从左到右经过窗户。起始杯子清晰、港口虚化。仅平滑移焦一次，时长一秒，落在船上后保持到结尾。构图固定，自然晨光，无字幕。"
+      },
+      "variant_clauses": {
+        "A": {
+          "en": "Start the focus pull at second four.",
+          "zh": "第 4 秒开始移焦。"
+        },
+        "B": {
+          "en": "Start the focus pull at second six.",
+          "zh": "第 6 秒开始移焦。"
+        }
+      },
+      "timeline": [
+        {
+          "start": 0,
+          "end": 3,
+          "action": {
+            "en": "Find the sharp cup edge; verify the spoon stays inside after the hand leaves.",
+            "zh": "观察清晰杯沿，确认手离开后勺子留在杯中。"
+          }
+        },
+        {
+          "start": 3,
+          "end": 7,
+          "action": {
+            "en": "Mark the first frame where the distant boat resolves; compare with the assigned cue.",
+            "zh": "记下远船开始清晰的时间，对照指定的移焦时点。"
+          }
+        },
+        {
+          "start": 7,
+          "end": 10,
+          "action": {
+            "en": "Watch the boat clear the window as the foreground stays out of focus.",
+            "zh": "观察小船穿过窗框，近景始终虚化。"
+          }
+        }
+      ],
+      "rubric": [
+        {
+          "axis": {
+            "en": "Subject continuity",
+            "zh": "主体连续"
+          },
+          "target": {
+            "en": "Cup and spoon keep their shapes; exactly one boat crosses left to right.",
+            "zh": "杯和勺的形状保持稳定，只有一艘船从左到右通过。"
+          }
+        },
+        {
+          "axis": {
+            "en": "Focus cue",
+            "zh": "移焦时点"
+          },
+          "target": {
+            "en": "Focus begins to shift within one second of the assigned cue and lands on the boat.",
+            "zh": "移焦起点与指定时点相差不超过一秒，并落在船上。"
+          }
+        },
+        {
+          "axis": {
+            "en": "Frame stability",
+            "zh": "构图稳定"
+          },
+          "target": {
+            "en": "The window corners stay fixed and focus holds after the transition.",
+            "zh": "窗框四角固定，移焦完成后焦点保持。"
+          }
+        }
+      ],
+      "veto": {
+        "en": "A cut or reframing substitutes for the focus pull.",
+        "zh": "画面用剪切或重新构图代替移焦。"
+      },
+      "experiment_status": "unrun"
+    }
+  ]
+}
